@@ -620,6 +620,7 @@ We will actively maintain this repository by incorporating new research as it em
   - **[ICLR, 2025/2024.10]** Accelerating Auto-regressive Text-to-Image Generation with Training-free Speculative Jacobi Decoding [Paper](https://arxiv.org/abs/2410.01699)
     
 ### Stability & Scaling 
+  - **[Arxiv, 2026.07]** Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework [Paper](https://arxiv.org/abs/2607.15933) [Code](https://github.com/VQ-Research/Wasserstein-VQ) [Page](https://vq-research.github.io/Wasserstein-VQ/)
   - **[Arxiv, 2025.03]** Improving Autoregressive Image Generation through Coarse-to-Fine Token Prediction [Paper](https://arxiv.org/pdf/2503.16194) [Code](https://github.com/GzyAftermath/CTF)
   - **[Arxiv, 2025.03]** Teaching Metric Distance to Autoregressive Multimodal Foundational Models [Paper](https://arxiv.org/pdf/2503.02379) 
   - **[Arxiv, 2024.12]** 3D representation in 512-Byte: Variational tokenizer is the key for autoregressive 3D generation [Paper](https://arxiv.org/pdf/2412.02202) [Page](https://sparse-mvs-2.github.io/VAT.IO/)
